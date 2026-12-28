@@ -1,0 +1,20 @@
+# Born Odd Stories: video source
+
+Vertical 1080x1920 videos drawn in code, with a Kokoro voice and generated music.
+
+Needs Python 3, Node with Playwright and Chromium, and ffmpeg.
+
+```
+bash setup.sh /home/user
+cd /home/user
+venv/bin/python voice2.py kokoro       # octopus and countdown: voice.wav, times.json
+python3 mk.py                          # writes their page.html and render.js
+venv/bin/python music2.py octopus      # mix.wav
+node octopus/render.js                 # final mp4
+node octopus/render.js 1,5,9 out.png   # preview frames only
+```
+
+`lie` and `shadow` have their own `voice.py`, `music.py` and `render.js`; run them in that order.
+A new video needs `lines.json` (narration), gaps in `voice2.py`, a drawing in `mk.py` and music in `music2.py`.
+
+The fonts, Baloo 2 and Patrick Hand, are under the SIL Open Font License.

@@ -1,0 +1,2 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage();await p.goto('file:///home/user/brand/page.html');await p.evaluate(()=>document.fonts.load('80px B'));
+for(const [f,n] of [['avatar','born-odd-logo'],['banner','born-odd-youtube-banner']]){const u=await p.evaluate(f=>{f=='avatar'?avatar():banner();return c.toDataURL('image/png')},f);fs.writeFileSync(`/home/user/brand/${n}.png`,Buffer.from(u.split(',')[1],'base64'))}await b.close()})()
