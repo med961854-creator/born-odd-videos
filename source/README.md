@@ -25,3 +25,9 @@ node wombat/render.js
 ```
 
 The fonts, Baloo 2 and Patrick Hand, are under the SIL Open Font License.
+
+## Long horizontal videos (1920x1080), like `long1`
+1. Write `lines.json`, `voice.json` and `moods.json` (first line of each music part, "play" or "soft"), then `scene.js`.
+2. `voice3.py <kokoro folder> <folder>`, `python3 mklong.py <folder>`, `musiclong.py <folder>`.
+3. Preview: `node renderlong.js <folder> stills "2.5,10,20" out.png`.
+4. Render in parallel: `node renderlong.js <folder> part <k> 4` for k = 0 to 3, then join the parts and `mix.wav` with ffmpeg.
