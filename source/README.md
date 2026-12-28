@@ -15,6 +15,13 @@ node octopus/render.js 1,5,9 out.png   # preview frames only
 ```
 
 `lie` and `shadow` have their own `voice.py`, `music.py` and `render.js`; run them in that order.
-A new video needs `lines.json` (narration), gaps in `voice2.py`, a drawing in `mk.py` and music in `music2.py`.
+New videos follow `wombat`: a folder with `lines.json` (narration), `voice.json` (gaps, voices), `scene.js` (drawing) and `fonts/`, then:
+
+```
+venv/bin/python voice3.py kokoro wombat
+python3 mk3.py wombat why-wombats-poop-cubes
+venv/bin/python music2.py wombat
+node wombat/render.js
+```
 
 The fonts, Baloo 2 and Patrick Hand, are under the SIL Open Font License.
