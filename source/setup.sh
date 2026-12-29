@@ -3,7 +3,7 @@
 # Restores the video workspace and downloads the open-source Kokoro voice.
 set -e
 SRC="$(cd "$(dirname "$0")" && pwd)"; W="${1:-/home/user}"; mkdir -p "$W/kokoro"
-for p in shadow lie octopus countdown wombat long1 coffee photo brain crow jelly brand; do mkdir -p "$W/$p"; cp -n "$SRC/$p"/* "$W/$p/"; cp -rn "$SRC/fonts" "$W/$p/"; done
+for p in shadow lie octopus countdown wombat long1 coffee photo brain crow jelly text1 brand; do mkdir -p "$W/$p"; cp -n "$SRC/$p"/* "$W/$p/"; cp -rn "$SRC/fonts" "$W/$p/"; done
 cp -n "$SRC"/*.py "$SRC"/*.js "$W/"
 [ "$W" = /home/user ] || grep -rl /home/user "$W" --include=*.py --include=*.js | xargs sed -i "s#/home/user/#$W/#g"
 U=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
