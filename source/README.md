@@ -31,3 +31,5 @@ The fonts, Baloo 2 and Patrick Hand, are under the SIL Open Font License.
 2. `voice3.py <kokoro folder> <folder>`, `python3 mklong.py <folder>`, `musiclong.py <folder>`.
 3. Preview: `node renderlong.js <folder> stills "2.5,10,20" out.png`.
 4. Render in parallel: `node renderlong.js <folder> part <k> 4` for k = 0 to 3, then join the parts and `mix.wav` with ffmpeg.
+
+Short videos can start from `common.js` (shared scene helpers): copy it to the top of `scene.js`, then add the scenes. `musiclong.py` also makes their music from `moods.json` ("play", "soft" or "dark").

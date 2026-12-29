@@ -16,11 +16,16 @@ for j,(l,m) in enumerate(mo):
             if k:note(k+tr,t,.4,.08,8)
             if i%4==0:note(bas[j//2%3][i//4%4]+tr,t,.9,.14,3)
             t+=.26
+        elif m=='dark':
+            if i%8==0:
+                for q in (33,40,48) if i%16 else (32,39,47):note(q,t,3.6,.10,.7,((1,1),(2,.3),(3,.1)))
+            if i%8 in(3,6):note((81,80,76,77)[i//8%4],t,1.6,.05,2.5,((1,1),(2.01,.3)))
+            t+=.45
         else:
             c=ch[j//2%2][i//8%4];note(c[(0,1,2,3,2,1,2,1)[i%8]]+12+tr,t,1.8,.075,2,((1,1),(2,.18)))
             if i%8==0:note(c[0]-12+tr,t,3.5,.12,.9,((1,1),(2,.2)))
             t+=.42
         i+=1
-for l in (5,19,32,44,57):
+for l in ((5,19,32,44,57) if sys.argv[1]=='long1' else ()):
     for j,k in enumerate((72,76,79,84)):note(k,T[l][0]-.15+j*.07,.8,.14,6)
 m=o[:n];vv=np.interp(np.arange(n)/sr,np.arange(len(v))/vs,v,right=0);w=sr//8;e=np.cumsum(np.abs(vv));e=(np.concatenate([e[w:],np.full(w,e[-1])])-e)/w;y=vv+m*.55*(1-.5*np.clip(e*8,0,1));f=2*sr;y[-f:]*=np.linspace(1,0,f);sf.write(D+'mix.wav',y/np.abs(y).max()*.95,sr)
