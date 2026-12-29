@@ -1,4 +1,4 @@
-const {chromium}=require('playwright'),fs=require('fs'),{execFileSync}=require('child_process');const D=__dirname,fps=30,N=Math.floor(31.667*fps),W=4,still=process.argv[2];
+const {chromium}=require('playwright'),fs=require('fs'),{execFileSync}=require('child_process');const D=__dirname,fps=30,N=Math.floor(31.567*fps),W=4,still=process.argv[2];
 (async()=>{const b=await chromium.launch(),dir=fs.mkdtempSync('/tmp/sh-'),L=JSON.parse(fs.readFileSync(D+'/lines.json')),T=JSON.parse(fs.readFileSync(D+'/times.json'));
 const idx=still?still.split(',').map(s=>Math.round(s*fps)):[...Array(N).keys()];
 await Promise.all([...Array(W)].map(async(_,w)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+D+'/page.html');await p.evaluate(async([l,t])=>{LN=l;TM=t;await document.fonts.load('80px B');await document.fonts.load('80px P')},[L,T]);
