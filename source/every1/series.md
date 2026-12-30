@@ -1,0 +1,4 @@
+# Everyone Remembers 2027 (YouTube, 3 parts, then one long video on Sunday)
+Part 1: 1 January. Everyone remembers the whole year except you. Mum hugs too long, a stranger repays 50 dollars from August. Nobody talks about October. You find your page: two dates, the second is 14 October.
+Part 2: You make them tell you: on 14 October you pulled a stranger (the man with the 50 dollars) out of the river, and did not come back up. Everyone woke up with a second chance. You are the only one who doesn't remember, because you were not there at the end of the year.
+Part 3: 14 October. You go to the bridge anyway, because he will fall. But everyone remembers, so the whole town is already there, holding hands and ropes. Nobody falls alone. On 31 December you find out what comes after: nobody remembers 2028. "And that's the best part."
