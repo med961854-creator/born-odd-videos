@@ -1,0 +1,4 @@
+# Every Sorry You Shrink (TikTok, 3 parts)
+Part 1: Every time you say sorry, you shrink one inch. You're British. By thirty you're the size of a teapot. Your dad has never said it: the tallest man in the country. Six years without a call, then he knocks: "I have something to tell you."
+Part 2: He kneels. "You're so small. What happened?" "You did." He says sorry, and a whole life of sorries comes at once. He's your size, smiling. But he isn't stopping.
+Part 3 (1 January, 14:00): He's the size of a thumb, then a crumb in your hand. Everyone always answers a sorry with "it's fine", and that never stopped anything. You say what nobody ever said to you: "I forgive you." He stops. Then he grows one inch, and so do you. Last idea: say sorry only when you mean it, and when somebody means it, answer.
