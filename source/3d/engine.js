@@ -24,7 +24,7 @@ export function lock(len,wid,bend,c){const n=7,cv=new THREE.CatmullRomCurve3([..
 export function paint(x,f,m,t=0){x.clearRect(0,0,512,512);const {mood='calm',look=[0,0],mouth=null,blink=0}=m,R=f.iris,ex=118;
  x.lineCap=x.lineJoin='round';const ink='#24122e';
  for(const s of[-1,1]){const cx=256+s*ex,cy=232;x.save();x.translate(cx,cy);
-  const shut=blink>.6||mood==='shut'||mood==='happy';
+  const shut=blink>.6||(m.wink&&s>0)||mood==='shut'||mood==='happy';
   if(shut){x.strokeStyle=ink;x.lineWidth=15;x.beginPath();mood==='happy'?x.arc(0,28,50,Math.PI*1.12,Math.PI*1.88):x.arc(0,-22,52,Math.PI*.14,Math.PI*.86);x.stroke()}
   else{const big=mood==='shock'?1.16:1,h=(mood==='angry'?62:74)*big,w=54*big;
    x.beginPath();x.ellipse(0,0,w,h,0,0,7);x.fillStyle='#fff';x.fill();x.save();x.clip();
